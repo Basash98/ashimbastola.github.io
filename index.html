@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ashim Bastola | Portfolio</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=IBM+Plex+Sans:wght@400;600&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="taskbar">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- scrolling banner, like the old marquee tag -->
+    <div class="banner">
+        <p>★ Welcome to my homepage! ★ Check out my projects ★ Thanks for stopping by ★</p>
+    </div>
+
+    <main>
+
+        <!-- About -->
+        <section class="window" id="about">
+            <div class="title-bar">
+                <h2>about_me.txt</h2>
+                <span>_ □ ×</span>
+            </div>
+            <div class="content">
+                <h1>Ashim Bastola<span class="cursor"></span></h1>
+                <p>I study computer engineering at Pulchowk Campus. I like building things, from games and simulators to route planners and logistics tools.</p>
+                <p>Most of my projects start with a problem I want to understand better, like how disks recover data or how to find a quick route across Kathmandu Valley. My coursework also covers microprocessor architecture and low-level programming.</p>
+                <ul class="facts">
+                    <li>Campus: Pulchowk</li>
+                    <li>Field: Computer engineering</li>
+                    <li>Projects here: games, simulators, logistics and routing</li>
+                </ul>
+                <a class="button" href="#projects">See my projects</a>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="window" id="projects">
+            <div class="title-bar">
+                <h2>projects</h2>
+                <span>_ □ ×</span>
+            </div>
+            <div class="content project-list">
+
+                <div class="project">
+                    <img class="screenshot" src="images/wave.png" alt="Player fighting goblins in a dungeon">
+                    <h3>Wave Survival Game</h3>
+                    <p>A wave survival game I made, in the style of Brotato.</p>
+                    <ul class="tags">
+                        <li>C++</li>
+                        <li>SFML</li>
+                    </ul>
+                    <a class="button" href="https://github.com/AnupCh37/WaveSurvivalGames" target="_blank">View on GitHub</a>
+                </div>
+
+                <div class="project">
+                    <img class="screenshot" src="images/farkada.png" alt="Farkada AI transport request page with a map">
+                    <h3>Farkada AI <span class="new">NEW!</span></h3>
+                    <p>Backhaul management that connects small shippers and producers with truckers, filling empty space on return trips. Includes ML features and real-time maps and updates.</p>
+                    <ul class="tags">
+                        <li>Next.js</li>
+                        <li>React</li>
+                        <li>FastAPI</li>
+                        <li>Python</li>
+                        <li>SQLite</li>
+                    </ul>
+                    <a class="button" href="https://github.com/AnupCh37/farkada-ai" target="_blank">View on GitHub</a>
+                </div>
+
+                <div class="project">
+                    <img class="screenshot" src="images/raid.png" alt="RAID simulator showing disk layout and recovery">
+                    <h3>RAID Simulator</h3>
+                    <p>A simulator for Redundant Array of Independent Disks (RAID).</p>
+                    <ul class="tags">
+                        <li>Python</li>
+                    </ul>
+                    <a class="button" href="https://github.com/Basash98/RAID" target="_blank">View on GitHub</a>
+                </div>
+
+                <div class="project">
+                    <img class="screenshot" src="images/3d.png" alt="View inside the 3D environment">
+                    <h3>3D Environment</h3>
+                    <p>A 3D environment simulator.</p>
+                    <ul class="tags">
+                        <li>C++</li>
+                    </ul>
+                    <a class="button" href="https://github.com/Basash98/3D-Environment" target="_blank">View on GitHub</a>
+                </div>
+
+                <div class="project">
+                    <img class="screenshot" src="images/logiroute.png" alt="Road map of Kathmandu Valley">
+                    <h3>LogiRoute</h3>
+                    <p>Maps the whole Kathmandu Valley as a graph and uses algorithms such as Dijkstra and A* to route goods for fast delivery.</p>
+                    <ul class="tags">
+                        <li>Python</li>
+                        <li>Dijkstra</li>
+                        <li>A*</li>
+                    </ul>
+                    <a class="button" href="https://github.com/Bipin-018/Logiroute" target="_blank">View on GitHub</a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="window" id="skills">
+            <div class="title-bar">
+                <h2>skills.cfg</h2>
+                <span>_ □ ×</span>
+            </div>
+            <div class="content skill-groups">
+                <div>
+                    <h3>Languages</h3>
+                    <ul class="tags">
+                        <li>C++</li>
+                        <li>Python</li>
+                        <li>Assembly</li>
+                        <li>HTML</li>
+                        <li>CSS</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Web and data</h3>
+                    <ul class="tags">
+                        <li>Next.js</li>
+                        <li>React</li>
+                        <li>FastAPI</li>
+                        <li>SQLite</li>
+                        <li>Real-time maps</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Core topics</h3>
+                    <ul class="tags">
+                        <li>Data structures and algorithms</li>
+                        <li>Microprocessors</li>
+                        <li>SFML</li>
+                        <li>Graph algorithms</li>
+                        <li>Machine learning</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="window" id="contact">
+            <div class="title-bar">
+                <h2>contact.exe</h2>
+                <span>_ □ ×</span>
+            </div>
+            <div class="content">
+                <p>Want to talk about a project? Reach me here.</p>
+                <div class="contact-links">
+                    <a class="button" href="mailto:bastolaashim2@gmail.com">Email me</a>
+                    <a class="button" href="https://github.com/Basash98" target="_blank">GitHub</a>
+                    <a class="button" href="https://www.instagram.com/ash_b44/" target="_blank">Instagram</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>

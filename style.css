@@ -1,0 +1,231 @@
+/* basic reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 70px;
+}
+
+body {
+  font-family: "IBM Plex Sans", sans-serif;
+  line-height: 1.6;
+  color: #1c1a33;
+  background-color: #3d3a78;
+  background-image: radial-gradient(#ffffff22 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+h1, h2, h3, .taskbar, .button {
+  font-family: "Pixelify Sans", monospace;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: clamp(36px, 8vw, 64px);
+  margin-bottom: 12px;
+}
+h2 {
+  font-size: 18px;
+}
+h3 {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+p {
+  max-width: 60ch;
+  margin-bottom: 16px;
+}
+
+/* top menu */
+.taskbar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px;
+  background: #e9e7f2;
+  border-bottom: 3px solid #6d6990;
+}
+
+/* old style raised buttons */
+.taskbar a, .button {
+  display: inline-block;
+  padding: 7px 14px;
+  color: #1c1a33;
+  background: #e9e7f2;
+  text-decoration: none;
+  border: 3px solid;
+  border-color: #fff #6d6990 #6d6990 #fff;
+}
+.taskbar a:hover, .button:hover {
+  background: #ffd23f;
+}
+.taskbar a:active, .button:active {
+  border-color: #6d6990 #fff #fff #6d6990;
+}
+
+/* windows */
+main {
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 12px;
+}
+
+.window {
+  margin-bottom: 32px;
+  background: #e9e7f2;
+  border: 3px solid;
+  border-color: #fff #6d6990 #6d6990 #fff;
+  box-shadow: 8px 8px 0 #0005;
+}
+
+.title-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 12px;
+  color: white;
+  background: linear-gradient(90deg, #1f3fbf, #7b4bd6);
+}
+
+.content {
+  padding: clamp(16px, 4vw, 32px);
+}
+
+/* blinking cursor next to my name */
+.cursor {
+  display: inline-block;
+  width: 0.5em;
+  height: 0.9em;
+  margin-left: 6px;
+  background: #1f3fbf;
+  animation: blink 1s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
+/* project cards */
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.project {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 14px;
+  background: white;
+  border: 2px solid #6d6990;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.project:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 6px 6px 0 #1f3fbf;
+}
+.project .button {
+  margin-top: auto;
+}
+
+.screenshot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  margin-bottom: 12px;
+  border: 2px solid #1c1a33;
+  background: #1c1a33;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin-bottom: 16px;
+}
+.tags li {
+  padding: 0 8px;
+  font-size: 14px;
+  background: white;
+  border: 1px solid #6d6990;
+}
+
+/* skills and contact */
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.facts {
+  list-style: "► ";
+  padding-left: 20px;
+  margin-bottom: 20px;
+}
+
+/* ---- extra 90s flair ---- */
+
+/* scrolling banner */
+.banner {
+  overflow: hidden;
+  white-space: nowrap;
+  color: #ffd23f;
+  background: black;
+}
+.banner p {
+  display: inline-block;
+  max-width: none;
+  margin: 0;
+  padding: 4px 0 4px 100%;
+  font-family: "Pixelify Sans", monospace;
+  animation: scroll 18s linear infinite;
+}
+.banner:hover p {
+  animation-play-state: paused;
+}
+@keyframes scroll {
+  to { transform: translateX(-100%); }
+}
+
+/* rainbow line under each title bar */
+.title-bar {
+  border-bottom: 4px solid;
+  border-image: linear-gradient(90deg, red, orange, yellow, lime, cyan, blue, magenta) 1;
+}
+
+/* my name gets a chunky shadow */
+h1 {
+  text-shadow: 3px 3px 0 #ffd23f, 6px 6px 0 #ff4fa3;
+}
+
+.new {
+  padding: 0 6px;
+  font-size: 13px;
+  color: white;
+  background: #d6006c;
+  animation: blink 1s steps(1) infinite;
+}
+
+/* turn off movement for people who ask for that */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .cursor, .new, .banner p { animation: none; }
+  .banner { white-space: normal; }
+  .banner p { padding-left: 12px; }
+}
