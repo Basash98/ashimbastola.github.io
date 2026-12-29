@@ -15,7 +15,7 @@ body {
   line-height: 1.6;
   color: #1c1a33;
   background-color: #3d3a78;
-  background-image: radial-gradient(#ffffff22 1px, transparent 1px);
+  background-image: radial-gradient(#ffffff22 2px, transparent 1px);
   background-size: 16px 16px;
 }
 
