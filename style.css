@@ -229,3 +229,79 @@ h1 {
   .banner { white-space: normal; }
   .banner p { padding-left: 12px; }
 }
+
+/* ---- stuff added by script.js ---- */
+.boot {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  padding: 24px;
+  white-space: pre-wrap;
+  font-family: monospace;
+  color: #5cff7a;
+  background: black;
+}
+
+.min-button {
+  width: 28px;
+  cursor: pointer;
+}
+.minimized .content {
+  display: none;
+}
+
+button.button {
+  cursor: pointer;
+  font-size: 16px;
+}
+.clock {
+  align-self: center;
+  font-family: "Pixelify Sans", monospace;
+}
+
+img.screenshot {
+  cursor: zoom-in;
+}
+.viewer {
+  margin: auto;
+  padding: 12px;
+  text-align: center;
+  background: #e9e7f2;
+  border: 3px solid #6d6990;
+}
+.viewer img {
+  display: block;
+  max-width: 85vw;
+  max-height: 75vh;
+  margin-bottom: 10px;
+}
+.viewer::backdrop {
+  background: #000c;
+}
+
+.sparkle {
+  position: fixed;
+  pointer-events: none;
+  color: #ffd23f;
+  animation: fall 0.6s forwards;
+}
+@keyframes fall {
+  to { transform: translateY(24px); opacity: 0; }
+}
+
+/* green screen theme */
+body.terminal { background-color: black; }
+.terminal .taskbar,
+.terminal .window,
+.terminal .project,
+.terminal .tags li,
+.terminal .button {
+  color: #5cff7a;
+  background: #07140a;
+  border-color: #2b8a3e;
+}
+.terminal .title-bar { background: #0f3d1c; }
+.terminal h1 { text-shadow: 0 0 10px #5cff7a; }
+.terminal .cursor { background: #5cff7a; }
+.terminal .clock { color: #5cff7a; }
+.terminal .button:hover { background: #14502a; }
